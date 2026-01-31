@@ -1,0 +1,1441 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.0912.2314                               -->
+<workbook original-version='18.1' source-build='2025.2.3 (20252.25.0912.2314)' source-platform='win' version='18.1' xml:base='https://public.tableau.com' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <repository-location derived-from='https://public.tableau.com/workbooks/Prac10_17616844364300?rev=1.6' id='Prac10_17616844364300' path='/workbooks' revision='1.7' />
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Sheet1 (Long-Term-Unemployment-Statistics)' inline='true' name='federated.0qo59ai1hov7vp1c0pch11kcerue' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Long-Term-Unemployment-Statistics' name='excel-direct.0wmssr3143vxw71cftgoy1s160di'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' interpretationMode='0' validate='no' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.0wmssr3143vxw71cftgoy1s160di' name='Sheet1' table='[Sheet1$]' type='table'>
+          <columns gridOrigin='A1:D1709:no:A1:D1709:0' header='yes' outcome='6'>
+            <column datatype='string' name='Age' ordinal='0' />
+            <column datatype='string' name='Gender' ordinal='1' />
+            <column datatype='date' name='Period' ordinal='2' />
+            <column datatype='integer' name='Unemployed' ordinal='3' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:D1709:no:A1:D1709:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Age</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Age]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Age</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_28971711B6504C238012C1662F0EAA55]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Gender</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Gender]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Gender</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_28971711B6504C238012C1662F0EAA55]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Period</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[Period]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Period</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_28971711B6504C238012C1662F0EAA55]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Unemployed</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Unemployed]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Unemployed</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_28971711B6504C238012C1662F0EAA55]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[Age]' role='dimension' type='nominal' />
+      <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+      <column caption='Sheet1' datatype='table' name='[__tableau_internal_object_id__].[Sheet1_28971711B6504C238012C1662F0EAA55]' role='measure' type='quantitative' />
+      <column-instance column='[Age]' derivation='Attribute' name='[attr:Age:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Age]' derivation='None' name='[none:Age:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/TUSHAR/AppData/Local/Temp/TableauTemp/#TableauTemp_1g09l890d3ny7k14l9fqy03p1q1q.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='10/28/2025 08:18:59 PM' username=''>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Age</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Age]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Age</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_28971711B6504C238012C1662F0EAA55]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Gender</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Gender]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Gender</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_28971711B6504C238012C1662F0EAA55]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Period</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Period]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Period</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Sheet1</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>122</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_28971711B6504C238012C1662F0EAA55]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Unemployed</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Unemployed]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Unemployed</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>553</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_28971711B6504C238012C1662F0EAA55]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[attr:Age:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;16 to 19 years&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;45 to 54 years&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;35 to 44 years&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;65 years and over&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;25 to 34 years&quot;</bucket>
+            </map>
+            <map to='#edc948'>
+              <bucket>&quot;55 to 64 years&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;20 to 24 years&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Gender:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Men&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Women&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Age:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;16 to 19 years&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;45 to 54 years&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;35 to 44 years&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;65 years and over&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;25 to 34 years&quot;</bucket>
+            </map>
+            <map to='#edc948'>
+              <bucket>&quot;55 to 64 years&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;20 to 24 years&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Sheet1' id='Sheet1_28971711B6504C238012C1662F0EAA55'>
+            <properties context=''>
+              <relation connection='excel-direct.0wmssr3143vxw71cftgoy1s160di' name='Sheet1' table='[Sheet1$]' type='table'>
+                <columns gridOrigin='A1:D1709:no:A1:D1709:0' header='yes' outcome='6'>
+                  <column datatype='string' name='Age' ordinal='0' />
+                  <column datatype='string' name='Gender' ordinal='1' />
+                  <column datatype='date' name='Period' ordinal='2' />
+                  <column datatype='integer' name='Unemployed' ordinal='3' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book'>Unemployment Trend Over Time by Gender.</run>
+          </formatted-text>
+        </title>
+        <caption>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book'>This chart shows how unemployment levels changed over time for both men and women. Each line represents a gender, allowing us to see the overall pattern month by month.</run>
+            <run fontalignment='1'>Æ&#10;</run>
+            <run fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book'>From the trend, we can observe if unemployment is rising or falling over time and whether there’s a consistent gap between male and female unemployment rates.</run>
+            <run fontalignment='1'>Æ&#10;</run>
+            <run fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book'>This helps identify periods of economic improvement or stress and highlights which gender group faced more instability</run>
+          </formatted-text>
+        </caption>
+      </layout-options>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Prac10_17616844364300/122957090?rev=' id='Sheet1' path='/workbooks/Prac10_17616844364300' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Long-Term-Unemployment-Statistics)' name='federated.0qo59ai1hov7vp1c0pch11kcerue' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0qo59ai1hov7vp1c0pch11kcerue'>
+            <column datatype='string' name='[Age]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='date' name='[Period]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[Unemployed]' role='measure' type='quantitative' />
+            <column-instance column='[Period]' derivation='Month' name='[mn:Period:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Age]' derivation='None' name='[none:Age:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Unemployed]' derivation='Sum' name='[sum:Unemployed:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Age:nk]'>
+            <groupfilter function='level-members' level='[none:Age:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Age:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.0qo59ai1hov7vp1c0pch11kcerue].[mn:Period:ok]' value='84' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Gender:nk]' />
+              <text column='[federated.0qo59ai1hov7vp1c0pch11kcerue].[sum:Unemployed:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0qo59ai1hov7vp1c0pch11kcerue].[sum:Unemployed:qk]</rows>
+        <cols>[federated.0qo59ai1hov7vp1c0pch11kcerue].[mn:Period:ok]</cols>
+      </table>
+      <simple-id uuid='{BCC5FF40-8D76-44F2-9AE7-9AE139DABA6E}' />
+    </worksheet>
+    <worksheet name='Sheet 2'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book' italic='true'>Gender Comparison by Age Group (Monthly View).</run>
+          </formatted-text>
+        </title>
+        <caption>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book'>This visualization compares male and female unemployment across different age groups for a selected month. Each pair of bars shows how unemployment differs between genders within the same age range.</run>
+            <run fontalignment='1'>Æ&#10;</run>
+            <run fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book'>It helps pinpoint which age groups are most affected and whether unemployment is more concentrated among younger or older workers.</run>
+            <run fontalignment='1'>Æ&#10;</run>
+            <run fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book'>By adjusting the month filter, we can see if these patterns remain consistent or shift over time.</run>
+          </formatted-text>
+        </caption>
+      </layout-options>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Prac10_17616844364300/122957091?rev=' id='Sheet2' path='/workbooks/Prac10_17616844364300' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Long-Term-Unemployment-Statistics)' name='federated.0qo59ai1hov7vp1c0pch11kcerue' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0qo59ai1hov7vp1c0pch11kcerue'>
+            <column datatype='string' name='[Age]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='date' name='[Period]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[Unemployed]' role='measure' type='quantitative' />
+            <column-instance column='[Period]' derivation='Month' name='[mn:Period:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Age]' derivation='None' name='[none:Age:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Unemployed]' derivation='Sum' name='[sum:Unemployed:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0qo59ai1hov7vp1c0pch11kcerue].[mn:Period:ok]'>
+            <groupfilter function='level-members' level='[mn:Period:ok]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0qo59ai1hov7vp1c0pch11kcerue].[mn:Period:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Age:nk]' value='133' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Gender:nk]' />
+              <text column='[federated.0qo59ai1hov7vp1c0pch11kcerue].[sum:Unemployed:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0qo59ai1hov7vp1c0pch11kcerue].[sum:Unemployed:qk]</rows>
+        <cols>[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Age:nk]</cols>
+      </table>
+      <simple-id uuid='{CCC4F714-ADAC-4FFB-9D41-928EE617A788}' />
+    </worksheet>
+    <worksheet name='Sheet 3'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book'>Cumulative Unemployment Trend by Gender.</run>
+          </formatted-text>
+        </title>
+        <caption>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book'>This area chart shows the total volume of unemployment contributed by men and women over time. The filled areas represent the magnitude of unemployment, making it easy to see which gender accounts for a larger share in each period.</run>
+            <run fontalignment='1'>Æ&#10;</run>
+            <run fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book'>It tells a broader story about labor market participation and gender impact over time. If one color consistently dominates, it indicates persistent inequality in unemployment distribution.</run>
+          </formatted-text>
+        </caption>
+      </layout-options>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Prac10_17616844364300/122957092?rev=' id='Sheet3' path='/workbooks/Prac10_17616844364300' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Long-Term-Unemployment-Statistics)' name='federated.0qo59ai1hov7vp1c0pch11kcerue' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0qo59ai1hov7vp1c0pch11kcerue'>
+            <column datatype='string' name='[Age]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='date' name='[Period]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[Unemployed]' role='measure' type='quantitative' />
+            <column-instance column='[Age]' derivation='None' name='[none:Age:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Unemployed]' derivation='Sum' name='[sum:Unemployed:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Period]' derivation='Year-Trunc' name='[tyr:Period:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Age:nk]'>
+            <groupfilter function='level-members' level='[none:Age:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Age:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Area' />
+            <encodings>
+              <color column='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Gender:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0qo59ai1hov7vp1c0pch11kcerue].[sum:Unemployed:qk]</rows>
+        <cols>[federated.0qo59ai1hov7vp1c0pch11kcerue].[tyr:Period:qk]</cols>
+      </table>
+      <simple-id uuid='{ED20EA40-1351-40C5-A45F-76CB7A034FE9}' />
+    </worksheet>
+    <worksheet name='Sheet 4'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book'>Unemployment Distribution by Age Group.</run>
+            <run fontalignment='1'>Æ&#10;</run>
+          </formatted-text>
+        </title>
+        <caption>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book'>This pie chart presents the share of unemployment across different age groups for a single month. Each slice represents an age category’s contribution to the total unemployed population.
+It quickly highlights which age groups face the highest unemployment burden. For example, larger slices among youth indicate early-career job challenges, while a balanced distribution suggests a more uniform impact across age brackets.</run>
+          </formatted-text>
+        </caption>
+      </layout-options>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Prac10_17616844364300/122957093?rev=' id='Sheet4' path='/workbooks/Prac10_17616844364300' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Long-Term-Unemployment-Statistics)' name='federated.0qo59ai1hov7vp1c0pch11kcerue' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0qo59ai1hov7vp1c0pch11kcerue'>
+            <column datatype='string' name='[Age]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='date' name='[Period]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[Unemployed]' role='measure' type='quantitative' />
+            <column-instance column='[Period]' derivation='Month' name='[mn:Period:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Age]' derivation='None' name='[none:Age:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Unemployed]' derivation='Sum' name='[sum:Unemployed:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0qo59ai1hov7vp1c0pch11kcerue].[mn:Period:ok]'>
+            <groupfilter from='1' function='range' level='[mn:Period:ok]' to='12' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Gender:nk]'>
+            <groupfilter function='level-members' level='[none:Gender:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0qo59ai1hov7vp1c0pch11kcerue].[mn:Period:ok]</column>
+            <column>[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Gender:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' value='792' />
+            <format attr='height' value='705' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Age:nk]' />
+              <size column='[federated.0qo59ai1hov7vp1c0pch11kcerue].[sum:Unemployed:qk]' />
+              <text column='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Age:nk]' />
+              <text column='[federated.0qo59ai1hov7vp1c0pch11kcerue].[sum:Unemployed:qk]' />
+              <text column='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Gender:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{048E0F76-EF97-4C84-9F17-F9894DB982D6}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Prac10_17616844364300/123096893?rev=' id='Dashboard1' path='/workbooks/Prac10_17616844364300' revision='' />
+      <style />
+      <size maxheight='860' maxwidth='1720' minheight='560' minwidth='1600' sizing-mode='range' />
+      <datasources>
+        <datasource caption='Sheet1 (Long-Term-Unemployment-Statistics)' name='federated.0qo59ai1hov7vp1c0pch11kcerue' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0qo59ai1hov7vp1c0pch11kcerue'>
+        <column datatype='string' name='[Age]' role='dimension' type='nominal' />
+        <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+        <column datatype='date' name='[Period]' role='dimension' type='ordinal' />
+        <column-instance column='[Period]' derivation='Month' name='[mn:Period:ok]' pivot='key' type='ordinal' />
+        <column-instance column='[Age]' derivation='None' name='[none:Age:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98120' id='7' param='horz' type-v2='layout-flow' w='99034' x='483' y='940'>
+            <zone h='98120' id='5' type-v2='layout-basic' w='89378' x='483' y='940' />
+            <zone fixed-size='160' h='98120' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='9656' x='89861' y='940'>
+              <zone h='5993' id='16' name='Sheet 4' pane-specification-id='0' param='[federated.0qo59ai1hov7vp1c0pch11kcerue].[sum:Unemployed:qk]' type-v2='size' w='9656' x='89861' y='940'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='17832' id='8' name='Sheet 1' param='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Age:nk]' type-v2='filter' w='9656' x='89861' y='6933'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='8461' id='9' name='Sheet 1' pane-specification-id='0' param='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Gender:nk]' type-v2='color' w='9656' x='89861' y='24765'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='17832' id='11' name='Sheet 2' param='[federated.0qo59ai1hov7vp1c0pch11kcerue].[mn:Period:ok]' type-v2='filter' w='9656' x='89861' y='33226'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='17832' id='13' name='Sheet 3' param='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Age:nk]' type-v2='filter' w='9656' x='89861' y='51058'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='12338' id='15' name='Sheet 4' param='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Gender:nk]' type-v2='filter' w='9656' x='89861' y='68890'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='17832' id='17' name='Sheet 4' pane-specification-id='0' param='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Age:nk]' type-v2='color' w='9656' x='89861' y='81228'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='43831' id='3' name='Sheet 1' w='44357' x='422' y='940' />
+        <zone h='52526' id='10' name='Sheet 2' w='46047' x='1207' y='46063' />
+        <zone h='38895' id='12' name='Sheet 3' w='44237' x='45383' y='823' />
+        <zone h='60165' id='14' name='Sheet 4' w='41159' x='48582' y='39365' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1600' minheight='1600' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='33' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='84000' id='32' param='vert' type-v2='layout-flow' w='84000' x='8000' y='8000'>
+                <zone h='17832' id='13' mode='checkdropdown' name='Sheet 3' param='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Age:nk]' type-v2='filter' w='9656' x='89861' y='51058'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='38895' id='12' is-fixed='true' name='Sheet 3' w='44237' x='45383' y='823'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='17832' id='8' mode='checkdropdown' name='Sheet 1' param='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Age:nk]' type-v2='filter' w='9656' x='89861' y='6933'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='43831' id='3' is-fixed='true' name='Sheet 1' w='44357' x='422' y='940'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8461' id='9' name='Sheet 1' pane-specification-id='0' param='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Gender:nk]' type-v2='color' w='9656' x='89861' y='24765'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='12338' id='15' mode='checkdropdown' name='Sheet 4' param='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Gender:nk]' type-v2='filter' w='9656' x='89861' y='68890'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='60165' id='14' is-fixed='true' name='Sheet 4' w='41159' x='48582' y='39365'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='5993' id='16' name='Sheet 4' pane-specification-id='0' param='[federated.0qo59ai1hov7vp1c0pch11kcerue].[sum:Unemployed:qk]' type-v2='size' w='9656' x='89861' y='940'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='17832' id='17' name='Sheet 4' pane-specification-id='0' param='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Age:nk]' type-v2='color' w='9656' x='89861' y='81228'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='17832' id='11' mode='checkdropdown' name='Sheet 2' param='[federated.0qo59ai1hov7vp1c0pch11kcerue].[mn:Period:ok]' type-v2='filter' w='9656' x='89861' y='33226'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='52526' id='10' is-fixed='true' name='Sheet 2' w='46047' x='1207' y='46063'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{DB7F2EEE-21BD-43E9-9F2B-07C2A92B6034}' />
+    </dashboard>
+    <dashboard name='Story 1' type='storyboard'>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Prac10_17616844364300/123096892?rev=' id='Story1' path='/workbooks/Prac10_17616844364300' revision='' />
+      <style />
+      <size maxheight='827' maxwidth='1650' minheight='827' minwidth='1650' preset-index='16' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='2' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98066' id='1' param='vert' removable='false' type-v2='layout-flow' w='99030' x='485' y='967'>
+            <zone h='5079' id='3' type-v2='title' w='99030' x='485' y='967' />
+            <zone fixed-size='123' h='14873' id='4' is-fixed='true' paired-zone-id='5' removable='false' type-v2='flipboard-nav' w='99030' x='485' y='6046' />
+            <zone h='78114' id='5' paired-zone-id='4' removable='false' type-v2='flipboard' w='99030' x='485' y='20919'>
+              <flipboard active-id='5' nav-type='caption' show-nav-arrows='true'>
+                <story-points>
+                  <story-point caption='Unemployment Trend Over Time by Gender.' captured-sheet='Sheet 1' id='1' />
+                  <story-point caption='Gender Comparison by Age Group (Monthly View).' captured-sheet='Sheet 2' id='2' />
+                  <story-point caption='Cumulative Unemployment Trend by Gender.' captured-sheet='Sheet 3' id='3' />
+                  <story-point caption='Unemployment Distribution by Age Group.&#10;' captured-sheet='Sheet 4' id='4' />
+                  <story-point caption='Unemployment Dashboard' captured-sheet='Dashboard 1' id='5' />
+                </story-points>
+              </flipboard>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone flipboard-zone-id='5' forceUpdate='true' h='41838' hidden='true' id='6' story-point-id='1' type-v2='text' w='33333' x='66788' y='56953'>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>This chart shows how unemployment levels changed over time for both men and women. Each line represents a gender, allowing us to see the overall pattern month by month.</run>
+            <run>Æ&#10;</run>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>From the trend, we can observe if unemployment is rising or falling over time and whether there’s a consistent gap between male and female unemployment rates.</run>
+            <run>Æ&#10;</run>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>This helps identify periods of economic improvement or stress and highlights which gender group faced more instability</run>
+          </formatted-text>
+        </zone>
+        <zone flipboard-zone-id='5' forceUpdate='true' h='36397' hidden='true' id='7' story-point-id='2' type-v2='text' w='33333' x='53394' y='20435'>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>This visualization compares male and female unemployment across different age groups for a selected month. Each pair of bars shows how unemployment differs between genders within the same age range.</run>
+            <run>Æ&#10;</run>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>It helps pinpoint which age groups are most affected and whether unemployment is more concentrated among younger or older workers.</run>
+            <run>Æ&#10;</run>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>By adjusting the month filter, we can see if these patterns remain consistent or shift over time.</run>
+          </formatted-text>
+        </zone>
+        <zone flipboard-zone-id='5' forceUpdate='true' h='54534' hidden='true' id='8' story-point-id='4' type-v2='text' w='38061' x='50788' y='29746'>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>This pie chart presents the share of unemployment across different age groups for a single month. Each slice represents an age category’s contribution to the total unemployed population.</run>
+            <run>Æ&#10;</run>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>It quickly highlights which age groups face the highest unemployment burden. For example, larger slices among youth indicate early-career job challenges, while a balanced distribution suggests a more uniform impact across age brackets.This pie chart presents the share of unemployment across different age groups for a single month. Each slice represents an age category’s contribution to the total unemployed population.</run>
+            <run>Æ&#10;</run>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>It quickly highlights which age groups face the highest unemployment burden. For example, larger slices among youth indicate early-career job challenges, while a balanced distribution suggests a more uniform impact across age brackets.</run>
+          </formatted-text>
+        </zone>
+        <zone flipboard-zone-id='5' forceUpdate='true' h='45224' hidden='true' id='9' story-point-id='3' type-v2='text' w='13030' x='86909' y='57074'>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>This area chart shows the total volume of unemployment contributed by men and women over time. The filled areas represent the magnitude of unemployment, making it easy to see which gender accounts for a larger share in each period.</run>
+          </formatted-text>
+        </zone>
+      </zones>
+      <simple-id uuid='{C180350F-E258-4FB5-AF38-167A7E6E942E}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='36'>
+            <card type='title' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='caption' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Age:nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Gender:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0qo59ai1hov7vp1c0pch11kcerue].[my:Period:ok]</field>
+            <field>[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Age:nk]</field>
+            <field>[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Gender:nk]</field>
+            <field>[federated.0qo59ai1hov7vp1c0pch11kcerue].[yr:Period:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{073CF328-F1C6-4C8F-A397-FF7C6BFAB3FE}' />
+    </window>
+    <window class='worksheet' name='Sheet 2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='37'>
+            <card type='title' />
+          </strip>
+          <strip size='89'>
+            <card type='caption' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0qo59ai1hov7vp1c0pch11kcerue].[mn:Period:ok]' type='filter' />
+            <card pane-specification-id='0' param='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Gender:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0qo59ai1hov7vp1c0pch11kcerue].[mn:Period:ok]</field>
+            <field>[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Age:nk]</field>
+            <field>[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Gender:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{1A52493C-5BDF-49F1-B481-32A746C8F0A8}' />
+    </window>
+    <window class='worksheet' name='Sheet 3'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='34'>
+            <card type='title' />
+          </strip>
+          <strip size='85'>
+            <card type='caption' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Age:nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Gender:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Age:nk]</field>
+            <field>[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Gender:nk]</field>
+            <field>[federated.0qo59ai1hov7vp1c0pch11kcerue].[yr:Period:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{2F681A0E-0E48-4A00-AEF3-28C47E5DCDAF}' />
+    </window>
+    <window class='worksheet' name='Sheet 4'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='37'>
+            <card type='title' />
+          </strip>
+          <strip size='85'>
+            <card type='caption' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='156'>
+            <card pane-specification-id='0' param='[federated.0qo59ai1hov7vp1c0pch11kcerue].[sum:Unemployed:qk]' type='size' />
+            <card pane-specification-id='0' param='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Age:nk]' type='color' />
+            <card param='[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Gender:nk]' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0qo59ai1hov7vp1c0pch11kcerue].[mn:Period:ok]</field>
+            <field>[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Age:nk]</field>
+            <field>[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Gender:nk]</field>
+            <field>[federated.0qo59ai1hov7vp1c0pch11kcerue].[yr:Period:ok]</field>
+          </color-one-way>
+        </highlight>
+        <floating-toolbar-visibility value='2' />
+      </viewpoint>
+      <simple-id uuid='{1127868D-B32D-402B-AC23-92DDB0D1EE82}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Story 1'>
+      <viewpoints />
+      <active id='-1' />
+      <simple-id uuid='{8489055B-9F07-4F05-AF80-FE1B37B906DC}' />
+    </window>
+    <window class='dashboard' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Sheet 1'>
+          <zoom type='entire-view' />
+          <highlight>
+            <color-one-way>
+              <field>[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Gender:nk]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+        <viewpoint name='Sheet 2'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 3'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 4'>
+          <highlight>
+            <color-one-way>
+              <field>[federated.0qo59ai1hov7vp1c0pch11kcerue].[none:Age:nk]</field>
+            </color-one-way>
+          </highlight>
+          <floating-toolbar-visibility value='2' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{4F245FBD-E24D-4DE5-B7E1-594EB3E098AC}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Story 1' width='192'>
+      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
+      hCEAAAAASUVORK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>
